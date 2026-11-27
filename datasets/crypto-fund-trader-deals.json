@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13492,
+    "title": "Black Friday: 30% Off Every Challenge",
+    "offer_type": "coupon",
+    "discount_value": "30%",
+    "scope": [
+      "All Challenges (1 Phase And 2 Phase Accounts)"
+    ],
+    "date_published": "2026-11-26",
+    "date_exp": "2026-11-29 23:59",
+    "event": "Black Friday",
+    "last_verified": "2026-11-26",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/",
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/"
+  },
+  {
     "deal_id": 13230,
     "title": "25% Off New 1-Phase Challenge",
     "offer_type": "coupon",
