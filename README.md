@@ -16,7 +16,7 @@ As of November 2026, the verified Crypto Fund Trader discount code is platinum5 
 ## Latest Crypto Fund Trader deal: Black Friday: 30% Off Every Challenge
 
 - Published: 2026-11-26
-- Offer ends: 2026-11-29 23:59
+- Offer ends: 2026-11-29 23:59 (ended)
 - Offer: 30% off
 - Event: Black Friday
 - Scope: All Challenges (1 Phase And 2 Phase Accounts)
@@ -35,7 +35,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Crypto Fund Trader deal?**
 
-**Black Friday: 30% Off Every Challenge** — published 2026-11-26. Offer ends: 2026-11-29 23:59. The offer is 30% off.
+**Black Friday: 30% Off Every Challenge** — published 2026-11-26. Offer ends: 2026-11-29 23:59 (ended). The offer is 30% off.
 
 ---
 
@@ -47,7 +47,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-26 | Crypto Fund Trader: Black Friday: 30% Off Every Challenge | 30% off | 2026-11-29 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/) |
+| 2026-11-26 | Crypto Fund Trader: Black Friday: 30% Off Every Challenge | 30% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/) |
 | 2026-11-14 | Crypto Fund Trader: 25% Off New 1-Phase Challenge | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-25-off-new-1-phase-challenge/) |
 | 2026-09-15 | Crypto Fund Trader: 22% Reduction on 1-Phase and 2-Phase Evaluations | 22% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-challenges/) |
 | 2026-08-26 | Crypto Fund Trader: 15% Off All 1-Phase and 2-Phase Evaluation Accounts | 15% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-15-off-evaluations/) |
