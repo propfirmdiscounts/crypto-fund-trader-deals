@@ -1,27 +1,27 @@
 # Crypto Fund Trader Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Crypto Fund Trader discount code is platinum5 — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 30% Off Every Challenge".
+As of December 2026, the verified Crypto Fund Trader discount code is platinum5 — 5% OFF, which can be applied on the checkout page anytime. The newest is "40% Off 5K to 25K, 25% Off 50K to 200K Today".
 
 - Code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-26
-- Trustpilot: [4.2/5 (1114 reviews)](https://www.trustpilot.com/review/cryptofundtrader.com)
+- Last deal published: 2026-11-30
+- Trustpilot: [4.1/5 (1118 reviews)](https://www.trustpilot.com/review/cryptofundtrader.com)
 - GitHub repository: [Crypto Fund Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/crypto-fund-trader-deals)
 - Activate: [Activate Crypto Fund Trader Discount Code](https://propfirmdiscount.com/go/cryptofundtrader)
 - Firm page: [Crypto Fund Trader Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/crypto-fund-trader/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Crypto Fund Trader API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Crypto Fund Trader deal: Black Friday: 30% Off Every Challenge
+## Latest Crypto Fund Trader deal: 40% Off 5K to 25K, 25% Off 50K to 200K Today
 
-- Published: 2026-11-26
-- Offer ends: 2026-11-29 23:59 (ended)
-- Offer: 30% off
-- Event: Black Friday
-- Scope: All Challenges (1 Phase And 2 Phase Accounts)
+- Published: 2026-11-30
+- Offer ends: 2026-11-30 18:59 (ended)
+- Offer: 40% off
+- Event: Cyber Monday
+- Scope: 5K To 200K Accounts, Tiered By Account Size
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Crypto Fund Trader Deal Page](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/)
+- Deal page: [Crypto Fund Trader Deal Page](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/)
 
 ## Crypto Fund Trader Discount Code & Deals History FAQ
 
@@ -35,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Crypto Fund Trader deal?**
 
-**Black Friday: 30% Off Every Challenge** — published 2026-11-26. Offer ends: 2026-11-29 23:59 (ended). The offer is 30% off.
+**40% Off 5K to 25K, 25% Off 50K to 200K Today** — published 2026-11-30. Offer ends: 2026-11-30 18:59 (ended). The offer is 40% off.
 
 ---
 
 ## Crypto Fund Trader Deals History
 
-Total deals tracked: **8**
+Total deals tracked: **9**
 
-### 2026 (6 deals)
+### 2026 (7 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Crypto Fund Trader: 40% Off 5K to 25K, 25% Off 50K to 200K Today | 40% off | 2026-11-30 18:59 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/) |
 | 2026-11-26 | Crypto Fund Trader: Black Friday: 30% Off Every Challenge | 30% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/) |
 | 2026-11-14 | Crypto Fund Trader: 25% Off New 1-Phase Challenge | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-25-off-new-1-phase-challenge/) |
 | 2026-09-15 | Crypto Fund Trader: 22% Reduction on 1-Phase and 2-Phase Evaluations | 22% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-challenges/) |
