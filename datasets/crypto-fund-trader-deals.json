@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13606,
+    "title": "10% Off CFT Challenges For The 4-Year Mark",
+    "offer_type": "coupon",
+    "discount_value": "10%",
+    "scope": [
+      "All Cft Challenges"
+    ],
+    "date_published": "2026-12-05",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-05",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/",
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/"
+  },
+  {
     "deal_id": 13529,
     "title": "40% Off 5K to 25K, 25% Off 50K to 200K Today",
     "offer_type": "coupon",
