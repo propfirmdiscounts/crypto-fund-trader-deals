@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13901,
+    "title": "20% Off All Accounts Plus Roulette Spin",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "All Accounts, Christmas Roulette, Spin Tomorrow Per Account"
+    ],
+    "date_published": "2026-12-17",
+    "date_exp": "2026-12-17",
+    "event": "Christmas",
+    "last_verified": "2026-12-17",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/",
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/"
+  },
+  {
     "deal_id": 13606,
     "title": "10% Off CFT Challenges For The 4-Year Mark",
     "offer_type": "coupon",
