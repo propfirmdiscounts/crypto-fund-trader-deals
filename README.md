@@ -16,7 +16,7 @@ As of December 2026, the verified Crypto Fund Trader discount code is platinum5 
 ## Latest Crypto Fund Trader deal: 20% Off All Accounts Plus Roulette Spin
 
 - Published: 2026-12-17
-- Offer ends: 2026-12-17
+- Offer ends: 2026-12-17 (ended)
 - Offer: 20% off
 - Event: Christmas
 - Scope: All Accounts, Christmas Roulette, Spin Tomorrow Per Account
@@ -35,7 +35,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Crypto Fund Trader deal?**
 
-**20% Off All Accounts Plus Roulette Spin** — published 2026-12-17. Offer ends: 2026-12-17. The offer is 20% off.
+**20% Off All Accounts Plus Roulette Spin** — published 2026-12-17. Offer ends: 2026-12-17 (ended). The offer is 20% off.
 
 ---
 
@@ -47,7 +47,7 @@ Total deals tracked: **11**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-17 | Crypto Fund Trader: 20% Off All Accounts Plus Roulette Spin | 20% off | 2026-12-17 | Christmas | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/) |
+| 2026-12-17 | Crypto Fund Trader: 20% Off All Accounts Plus Roulette Spin | 20% off | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/) |
 | 2026-12-05 | Crypto Fund Trader: 10% Off CFT Challenges For The 4-Year Mark | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/) |
 | 2026-11-30 | Crypto Fund Trader: 40% Off 5K to 25K, 25% Off 50K to 200K Today | 40% off | 2026-11-30 18:59 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/) |
 | 2026-11-26 | Crypto Fund Trader: Black Friday: 30% Off Every Challenge | 30% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/) |
