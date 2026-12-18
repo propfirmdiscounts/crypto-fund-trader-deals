@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Crypto Fund Trader discount code is platinum5 — 5% OFF, which can be applied on the checkout page anytime. The newest is "20% Off All Accounts Plus Roulette Spin".
 
+> Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.
+>
+> — Crypto Fund Trader, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/cryptofundtrader.com)
+
 - Code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
