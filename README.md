@@ -1,6 +1,6 @@
 # Crypto Fund Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Crypto Fund Trader discount code is platinum5 — 5% OFF, which can be applied on the checkout page anytime. The newest is "22% Off Evaluation Entry Before New Year 2027".
+As of January 2027, the verified Crypto Fund Trader discount code is platinum5 — 5% OFF, which can be applied on the checkout page anytime. The newest is "Crypto Fund Trader 22% Off New Year 2027".
 
 > Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Crypto Fund Trader discount code is platinum5 
 - Code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-30
+- Last deal published: 2026-12-31
 - Trustpilot: [4.2/5 (1132 reviews)](https://www.trustpilot.com/review/cryptofundtrader.com)
 - GitHub repository: [Crypto Fund Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/crypto-fund-trader-deals)
 - Activate: [Activate Crypto Fund Trader Discount Code](https://propfirmdiscount.com/go/cryptofundtrader)
@@ -17,15 +17,15 @@ As of December 2026, the verified Crypto Fund Trader discount code is platinum5 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Crypto Fund Trader API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Crypto Fund Trader deal: 22% Off Evaluation Entry Before New Year 2027
+## Latest Crypto Fund Trader deal: Crypto Fund Trader 22% Off New Year 2027
 
-- Published: 2026-12-30
-- Offer ends: 2026-12-31 18:59
+- Published: 2026-12-31
+- Offer ends: 2027-01-04 18:59
 - Offer: 22% off
 - Event: New Year's Eve
-- Scope: Year-End Promotion, Eligible Programmes And Account Sizes Not Stated
+- Scope: All Accounts, 1 Phase, 2 Phases, New Year 2027
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Crypto Fund Trader Deal Page](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-new-year-2027/)
+- Deal page: [Crypto Fund Trader Deal Page](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-all-accounts-new-year-2027/)
 
 ## Crypto Fund Trader Discount Code & Deals History FAQ
 
@@ -39,19 +39,20 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Crypto Fund Trader deal?**
 
-**22% Off Evaluation Entry Before New Year 2027** — published 2026-12-30. Offer ends: 2026-12-31 18:59. The offer is 22% off.
+**Crypto Fund Trader 22% Off New Year 2027** — published 2026-12-31. Offer ends: 2027-01-04 18:59. The offer is 22% off.
 
 ---
 
 ## Crypto Fund Trader Deals History
 
-Total deals tracked: **12**
+Total deals tracked: **13**
 
-### 2026 (10 deals)
+### 2026 (11 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-30 | Crypto Fund Trader: 22% Off Evaluation Entry Before New Year 2027 | 22% off | 2026-12-31 18:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-new-year-2027/) |
+| 2026-12-31 | Crypto Fund Trader: Crypto Fund Trader 22% Off New Year 2027 | 22% off | 2027-01-04 18:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-all-accounts-new-year-2027/) |
+| 2026-12-30 | Crypto Fund Trader: 22% Off Evaluation Entry Before New Year 2027 | 22% off | 2026-12-31 18:59 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-new-year-2027/) |
 | 2026-12-17 | Crypto Fund Trader: 20% Off All Accounts Plus Roulette Spin | 20% off | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/) |
 | 2026-12-05 | Crypto Fund Trader: 10% Off CFT Challenges For The 4-Year Mark | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/) |
 | 2026-11-30 | Crypto Fund Trader: 40% Off 5K to 25K, 25% Off 50K to 200K Today | 40% off | 2026-11-30 18:59 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/) |
